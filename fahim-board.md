@@ -2,7 +2,7 @@
 
 Filter: assembly-line org + SRGA repos
 
-SRGA deadline: 2026-12-23 | In progress: 1 | Ready: 99 | Blocked: 0 | Done: 4
+SRGA deadline: 2026-12-23 | In progress: 1 | Ready: 97 | Blocked: 0 | Done: 6
 
 ## How to use this board
 
@@ -67,7 +67,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | statements.finopsbricks.com | parity-transactions |  | M | yes | IN PROGRESS — CLI `transactions delete` shipped  | `POST /api/v1/transactions/:id/apply-rules` — perm `transa |  |
 | finopsbricks | statements.finopsbricks.com | prevent-refetch-on-tab-change |  | L | yes | NOT STARTED |  |  |
 | finopsbricks | statements.finopsbricks.com | raw-parsed-data-migration |  | L | yes | IN PROGRESS (~50%) |  |  |
-| finopsbricks | statements.finopsbricks.com | sbi_save_v2__xlsx-summary-row |  | S | yes | IN PROGRESS (~90%) — shipped and org `alex` repr | Find other `sbi_save_v2__xlsx` statements with 0 / 0 balance |  |
 | finopsbricks | statements.finopsbricks.com | statement-period-filter |  | L | yes | IN PROGRESS (~75%) | Create `PATCH /api/v1/statements/:id/period` endpoint |  |
 | finopsbricks | statements.finopsbricks.com | tab-implementation-comparison |  | L | yes | NOT STARTED | Create layout.jsx with shared header and tab navigation |  |
 | finopsbricks | statements.finopsbricks.com | transfer-pairs |  | S | yes | NOT STARTED | Data model and how a pair survives a statement retry (rows a |  |
@@ -75,7 +74,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | assembly-line | factory-chisel | bank-reconciliation-lines | 1 | L | yes | Phase 3 started (2026-10-05): salaries, SPSG payme |  |  |
 | finopsbricks | statements.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S | yes | IN PROGRESS (~30%) |  |  |
 | finopsbricks | statements.finopsbricks.com | icici_cc__csv | 1 | M | yes | IN PROGRESS (~50%) | Fix `opening_balance` calculation |  |
-| finopsbricks | statements.finopsbricks.com | icici_curr__txt-period-from-bf | 1 | S | yes | IN PROGRESS (~90%) — shipped and org `alex` repr | Check other orgs for `icici_curr__txt` statements with the s |  |
 | finopsbricks | statements.finopsbricks.com | icici_save__pdf-monthly-estatement | 1 | M | yes | IN PROGRESS (~80%) — fix shipped (a7de5179); ret | Balance check fails the statement when rows don't tie. Not a |  |
 | finopsbricks | statements.finopsbricks.com | icici_save__xlsx-reparse-keeps-transaction-date-copies | 1 | S | yes | EVALUATION — root cause found; data cleanup and  | Before/after list of the 526 rows, approved by Alex (account |  |
 | finopsbricks | statements.finopsbricks.com | sample-statement-sourcing | 1 | L | yes | IN PROGRESS — expanding parser coverage (10 pars | Replace real identifiers in the U.S. Bank / TD / Westpac moc |  |
@@ -142,3 +140,5 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | snapshots.finopsbricks.com | widget-configuration |  | yes | 2026-12-03 |
 | finopsbricks | statements.finopsbricks.com | decoupling-auth-service |  | yes | 2026-12-03 |
 | finopsbricks | statements.finopsbricks.com | confirm-account-status-migration |  | yes | 2026-12-03 |
+| finopsbricks | statements.finopsbricks.com | icici_curr__txt-period-from-bf | 1 | yes | 2026-12-03 |
+| finopsbricks | statements.finopsbricks.com | sbi_save_v2__xlsx-summary-row |  | yes | 2026-12-03 |
