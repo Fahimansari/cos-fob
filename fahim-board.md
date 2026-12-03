@@ -2,7 +2,7 @@
 
 Filter: assembly-line org + SRGA repos
 
-SRGA deadline: 2026-12-23 | In progress: 1 | Ready: 100 | Blocked: 0 | Done: 3
+SRGA deadline: 2026-12-23 | In progress: 1 | Ready: 99 | Blocked: 0 | Done: 4
 
 ## How to use this board
 
@@ -48,7 +48,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | statements.finopsbricks.com | claude-code-agents-skills-commands-study |  | L | yes | NOT STARTED | 1. **Discuss this architecture** - Does the three-layer mode |  |
 | finopsbricks | statements.finopsbricks.com | cli-api-ui-feature-parity |  | L | yes | ANALYSIS (no code changes) |  |  |
 | finopsbricks | statements.finopsbricks.com | config-based-discovery |  | L | yes |  | 1. Review this document with team |  |
-| finopsbricks | statements.finopsbricks.com | confirm-account-status-migration |  | S | yes | NOT STARTED | Check that `accounts.status` exists in prod and `accounts.is |  |
 | finopsbricks | statements.finopsbricks.com | consolidate-statement-upload-api |  | L | yes | IN PROGRESS (~90% — code complete; runtime + WAF | **Runtime check**: confirm events now arrive (no more 429 on |  |
 | finopsbricks | statements.finopsbricks.com | coverage-tracking-architecture |  | M | yes | IN PROGRESS (~65%) | Remove `has_parser` from `bankCoverage.js` |  |
 | finopsbricks | statements.finopsbricks.com | decouple-ocr-identification-from-extraction |  | L | yes | IN PROGRESS (~95%) — implementation done & valid | Decide the mock layout: keep the extracted `.txt` (fast, det |  |
@@ -142,3 +141,4 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | snapshots.finopsbricks.com | presentation-polish |  | yes | 2026-12-03 |
 | finopsbricks | snapshots.finopsbricks.com | widget-configuration |  | yes | 2026-12-03 |
 | finopsbricks | statements.finopsbricks.com | decoupling-auth-service |  | yes | 2026-12-03 |
+| finopsbricks | statements.finopsbricks.com | confirm-account-status-migration |  | yes | 2026-12-03 |
