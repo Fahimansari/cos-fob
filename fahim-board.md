@@ -1,6 +1,6 @@
 # Fahim Task Board -- 2026-12-05
 
-SRGA deadline: 2026-12-23 | In progress: 0 | Ready: 540 | Blocked: 2 | Done: 56
+SRGA deadline: 2026-12-23 | In progress: 3 | Ready: 533 | Blocked: 2 | Done: 60
 
 ## How to use this board
 
@@ -18,18 +18,15 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 
 | Org | Repo | Task | Area | Size | SRGA | WIP Status | First step |
 |-----|------|------|------|------|------|------------|------------|
-
-(none)
+| interalops-ai | console.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | WIP created locally | Push to repo (no write access currently) |
+| interalops-ai | timelog.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | WIP created locally | Push to repo (no write access currently) |
+| interalops-ai | tne.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | WIP created locally | Push to repo (no write access currently) |
 
 ## Ready
 
 | Org | Repo | Task | Area | Size | SRGA | WIP Status | First step | Done when |
 |-----|------|------|------|------|------|------------|------------|-----------|
 | assembly-line | factory-chisel | bank-reconciliation-lines | 1 | L | yes | Phase 3 started (2026-10-05): salaries, SPSG payments and th |  |  |
-| assembly-line | orchestrator.assemblyline.sh | cleanup-ci-deploy-workflows | 1 | S | yes | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | ledger.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S | yes | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | mdm.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S | yes | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | snapshots.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S | yes | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | statements.finopsbricks.com | icici_cc__csv | 1 | M | yes |  | Fix `opening_balance` calculation |  |
 | finopsbricks | statements.finopsbricks.com | icici_save__pdf-monthly-estatement | 1 |  | yes |  |  |  |
 | finopsbricks | statements.finopsbricks.com | icici_save__xlsx-reparse-keeps-transaction-date-copies | 1 |  | yes |  |  |  |
@@ -131,10 +128,7 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | worker-emiritus | emeritus-payment-reconciliation-proposal | 1 | S |  | IN PROGRESS (~70%) |  |  |
 | finopsbricks | worker-o2c | genericize-classification-and-invoices | 1 | M |  | COMPLETE |  |  |
 | finopsbricks | worker_ather | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| interalops-ai | console.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | interalops-ai | console.internalops.ai | typecheck-in-ci | 1 | S |  | NOT STARTED |  |  |
-| interalops-ai | timelog.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| interalops-ai | tne.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
 | interalops-ai | tne.internalops.ai | policies-and-rates | 1 | S |  | NOT STARTED |  |  |
 | interalops-ai | tne.internalops.ai | workflow-engine | 1 | M |  | NOT STARTED |  |  |
 | finopsbricks | app-template | db-setup-dollar-quoting | 2 | S |  | NOT STARTED |  |  |
@@ -577,6 +571,10 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 
 | Org | Repo | Task | Area | SRGA | Done date |
 |-----|------|------|------|------|-----------|
+| finopsbricks | mdm.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
+| finopsbricks | snapshots.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
+| finopsbricks | ledger.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
+| assembly-line | orchestrator.assemblyline.sh | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | finopsbricks | statements.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | finopsbricks | statements.finopsbricks.com | jpm_curr__pdf |  | yes | 2026-12-05 |
 | finopsbricks | transactions-cashflowy-io | icici_cc__csv | 1 |  | 2026-12-05 |

@@ -2,7 +2,7 @@
 
 Topic filter: none
 
-Scanned: 660 WIP files | Fahim-ready: 544 | Not ready: 100 | Done/closed: 16
+Scanned: 660 WIP files | Fahim-ready: 540 | Not ready: 100 | Done/closed: 16
 
 ## Fahim-ready
 
@@ -80,7 +80,6 @@ Scanned: 660 WIP files | Fahim-ready: 544 | Not ready: 100 | Done/closed: 16
 | 70 | assembly-line | lib-factory-archive | ai-sdk-adoption | [ai-sdk-adoption.md](../../assembly-line/repos/lib-factory-archive/docs/wip/ai-sdk-adoption.md) |
 | 71 | assembly-line | lib-factory-archive | config-based-step-discovery | [config-based-step-discovery.md](../../assembly-line/repos/lib-factory-archive/docs/wip/config-based-step-discovery.md) |
 | 72 | assembly-line | lib-factory-archive | multi-step-workpiece | [multi-step-workpiece.md](../../assembly-line/repos/lib-factory-archive/docs/wip/multi-step-workpiece.md) |
-| 73 | assembly-line | orchestrator.assemblyline.sh | cleanup-ci-deploy-workflows | [cleanup-ci-deploy-workflows.md](../../assembly-line/repos/orchestrator.assemblyline.sh/docs/wip/cleanup-ci-deploy-workflows.md) |
 | 74 | assembly-line | orchestrator.assemblyline.sh | line-visualisation | [line-visualisation.md](../../assembly-line/repos/orchestrator.assemblyline.sh/docs/wip/line-visualisation.md) |
 | 75 | assembly-line | orchestrator.assemblyline.sh | recreate-an-existing-line | [recreate-an-existing-line.md](../../assembly-line/repos/orchestrator.assemblyline.sh/docs/wip/recreate-an-existing-line.md) |
 | 76 | assembly-line | orchestrator.assemblyline.sh | widgets-in-markdown | [widgets-in-markdown.md](../../assembly-line/repos/orchestrator.assemblyline.sh/docs/wip/widgets-in-markdown.md) |
@@ -230,7 +229,6 @@ Scanned: 660 WIP files | Fahim-ready: 544 | Not ready: 100 | Done/closed: 16
 | 220 | finopsbricks | fob-watch | tab-data-cache | [tab-data-cache.md](../../finopsbricks/repos/fob-watch/docs/wip/tab-data-cache.md) |
 | 221 | finopsbricks | internalops.ai | cleanup-ci-deploy-workflows | [cleanup-ci-deploy-workflows.md](../../finopsbricks/repos/internalops.ai/docs/wip/cleanup-ci-deploy-workflows.md) |
 | 222 | finopsbricks | internalops.ai | marketing-audit | [marketing-audit.md](../../finopsbricks/repos/internalops.ai/docs/wip/marketing-audit.md) |
-| 223 | finopsbricks | ledger.finopsbricks.com | cleanup-ci-deploy-workflows | [cleanup-ci-deploy-workflows.md](../../finopsbricks/repos/ledger.finopsbricks.com/docs/wip/cleanup-ci-deploy-workflows.md) |
 | 224 | finopsbricks | lib-ui | breadcrumb-link-full-reload | [breadcrumb-link-full-reload.md](../../finopsbricks/repos/lib-ui/docs/wip/breadcrumb-link-full-reload.md) |
 | 225 | finopsbricks | lib-ui | button-aschild-icon-wrap | [button-aschild-icon-wrap.md](../../finopsbricks/repos/lib-ui/docs/wip/button-aschild-icon-wrap.md) |
 | 226 | finopsbricks | lib-ui | checkbox-indeterminate-icon | [checkbox-indeterminate-icon.md](../../finopsbricks/repos/lib-ui/docs/wip/checkbox-indeterminate-icon.md) |
@@ -288,7 +286,6 @@ Scanned: 660 WIP files | Fahim-ready: 544 | Not ready: 100 | Done/closed: 16
 | 278 | finopsbricks | mail.finopsbricks.com | 12-thread-aware-trimming | [12-thread-aware-trimming.md](../../finopsbricks/repos/mail.finopsbricks.com/docs/wip/12-thread-aware-trimming.md) |
 | 279 | finopsbricks | mail.finopsbricks.com | 13-load-message-bodies-on-expand | [13-load-message-bodies-on-expand.md](../../finopsbricks/repos/mail.finopsbricks.com/docs/wip/13-load-message-bodies-on-expand.md) |
 | 280 | finopsbricks | mail.finopsbricks.com | cleanup-ci-deploy-workflows | [cleanup-ci-deploy-workflows.md](../../finopsbricks/repos/mail.finopsbricks.com/docs/wip/cleanup-ci-deploy-workflows.md) |
-| 281 | finopsbricks | mdm.finopsbricks.com | cleanup-ci-deploy-workflows | [cleanup-ci-deploy-workflows.md](../../finopsbricks/repos/mdm.finopsbricks.com/docs/wip/cleanup-ci-deploy-workflows.md) |
 | 282 | finopsbricks | mdm.finopsbricks.com | mdm-docs-discoverability | [mdm-docs-discoverability.md](../../finopsbricks/repos/mdm.finopsbricks.com/docs/wip/mdm-docs-discoverability.md) |
 | 283 | finopsbricks | mdm.finopsbricks.com | mdm-field-type-validation | [mdm-field-type-validation.md](../../finopsbricks/repos/mdm.finopsbricks.com/docs/wip/mdm-field-type-validation.md) |
 | 284 | finopsbricks | mdm.finopsbricks.com | mdm-lookup-pulled-time | [mdm-lookup-pulled-time.md](../../finopsbricks/repos/mdm.finopsbricks.com/docs/wip/mdm-lookup-pulled-time.md) |
@@ -338,7 +335,6 @@ Scanned: 660 WIP files | Fahim-ready: 544 | Not ready: 100 | Done/closed: 16
 | 328 | finopsbricks | recordings.finopsbricks.com | devops-setup | [devops-setup.md](../../finopsbricks/repos/recordings.finopsbricks.com/docs/wip/devops-setup.md) |
 | 329 | finopsbricks | recordings.finopsbricks.com | notes-api | [notes-api.md](../../finopsbricks/repos/recordings.finopsbricks.com/docs/wip/notes-api.md) |
 | 330 | finopsbricks | snapshots.finopsbricks.com | api-docs-link-fob-snap | [api-docs-link-fob-snap.md](../../finopsbricks/repos/snapshots.finopsbricks.com/docs/wip/api-docs-link-fob-snap.md) |
-| 331 | finopsbricks | snapshots.finopsbricks.com | cleanup-ci-deploy-workflows | [cleanup-ci-deploy-workflows.md](../../finopsbricks/repos/snapshots.finopsbricks.com/docs/wip/cleanup-ci-deploy-workflows.md) |
 | 332 | finopsbricks | snapshots.finopsbricks.com | dashboard-as-of-scrubber | [dashboard-as-of-scrubber.md](../../finopsbricks/repos/snapshots.finopsbricks.com/docs/wip/dashboard-as-of-scrubber.md) |
 | 333 | finopsbricks | snapshots.finopsbricks.com | demo-seed-data | [demo-seed-data.md](../../finopsbricks/repos/snapshots.finopsbricks.com/docs/wip/demo-seed-data.md) |
 | 334 | finopsbricks | snapshots.finopsbricks.com | rest-api-expansion | [rest-api-expansion.md](../../finopsbricks/repos/snapshots.finopsbricks.com/docs/wip/rest-api-expansion.md) |
