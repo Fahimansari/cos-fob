@@ -1,6 +1,6 @@
 # Fahim Task Board -- 2026-12-05
 
-SRGA deadline: 2026-12-23 | In progress: 3 | Ready: 533 | Blocked: 2 | Done: 60
+SRGA deadline: 2026-12-23 | In progress: 3 | Ready: 512 | Blocked: 2 | Done: 60 | Deleted: 19
 
 ## How to use this board
 
@@ -33,14 +33,12 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | statements.finopsbricks.com | sample-statement-sourcing | 1 | L | yes | IN PROGRESS — expanding parser coverage (10 parsers built 20 | Replace real identifiers in the U.S. Bank / TD / Westpac moc |  |
 | finopsbricks | statements.finopsbricks.com | lib-ui-parameterized-components | 2 | L | yes | NOT STARTED |  |  |
 | finopsbricks | fob-stm | commander-prototype | 3 | L | yes |  |  |  |
-| finopsbricks | snapshots.finopsbricks.com | test-coverage | 3 | S | yes | NOT STARTED | Diff engine (`computeSnapshotDiff`) once built — see [snap |  |
 | finopsbricks | statements.finopsbricks.com | multiline-and-date-test-coverage-audit | 3 |  | yes |  |  |  |
 | finopsbricks | statements.finopsbricks.com | parser-conflict-analysis-results | 3 | M | yes | IN PROGRESS (~50%) | 1. Fix `icici_curr__csv` isValid() to be more restrictive |  |
 | finopsbricks | statements.finopsbricks.com | parser-matrix-results | 3 | M | yes | IN PROGRESS (~50%) |  |  |
 | finopsbricks | statements.finopsbricks.com | parsers-maggi-statements | 3 | L | yes | IN PROGRESS (~95%) — 31/32 uploaded `complete`; only Sapphir |  |  |
 | finopsbricks | statements.finopsbricks.com | remove-sorting-from-parsers | 3 | M | yes |  |  |  |
 | finopsbricks | statements.finopsbricks.com | test-coverage-gaps | 3 | M | yes | IN PROGRESS (~30%) | `tests/utils/server/export/transformTransactionData.test.js` |  |
-| finopsbricks | mdm.finopsbricks.com | mdm-docs-discoverability | 4 | S | yes | NOT STARTED |  |  |
 | finopsbricks | snapshots.finopsbricks.com | api-docs-link-fob-snap | 4 | S | yes | NOT STARTED | Add a `fob-snap` example and link to `content/docs/guide/qui |  |
 | finopsbricks | statements.finopsbricks.com | fix-seo-crawlability-blocker | 4 | M | yes | IN PROGRESS (~95%) |  |  |
 | finopsbricks | statements.finopsbricks.com | marketing-standards-gaps | 4 | S | yes | NOT STARTED |  |  |
@@ -96,7 +94,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | cashflowy | switchless | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | app-template | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | assistant.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | auth.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | billing.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | chat.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | console.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
@@ -136,7 +133,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | app-template | sm-phone-desktop-line-rollout | 2 | M |  | NOT STARTED |  |  |
 | finopsbricks | app-template | template-refresh-middleware-and-lib-ui | 2 | M |  | PHASES 1–2 COMPLETE — release (Phase 3) open |  |  |
 | finopsbricks | assistant.finopsbricks.com | replace-amplitude-with-umami | 2 | S |  | IN PROGRESS: code committed, ship waits on the app's Umami w |  |  |
-| finopsbricks | auth.finopsbricks.com | consolidate-components-to-lib-ui | 2 | S |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | settings-lib-ui-extraction | 2 | S |  | COMPLETE |  |  |
 | finopsbricks | billing.finopsbricks.com | sortable-header-to-lib-ui | 2 | M |  | COMPLETE |  |  |
 | finopsbricks | console.finopsbricks.com | add-umami | 2 | S |  | IN PROGRESS: code committed, ship pending |  |  |
@@ -261,23 +257,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | accounting-process-standards | step-capabilities-documentation |  | S |  | COMPLETE |  |  |
 | finopsbricks | accounting-process-standards | template-over-inline-migration |  | M |  | COMPLETE (Phases 1-6, except Phase 3 skipped) |  |  |
 | finopsbricks | assistant.finopsbricks.com | assistant-next-steps |  | S |  | NOT STARTED (roadmap / planning) | ### Phase A: Capability surface — wire REAL statements data ❌  ← recommended nex |  |
-| finopsbricks | auth.finopsbricks.com | add-api-route-tests |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | add-centralized-jsdoc-types |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | add-hook-and-service-tests |  | M |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | adopt-conventional-commits |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | api-versioning-v0-v1 |  | M |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | delete-returns-deleted-object |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | enable-ts-check-incrementally |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | engineering-standards-deviations |  | L |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | engineering-standards-deviations-round2 |  | M |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | expand-jsdoc-coverage |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | extract-service-layer |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | fix-boolean-naming-to-be-deleted |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | format-entity-pattern |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | member-invitations |  | L |  | IN PROGRESS (~95%) — Phases 0–3 complete; deploy + deferred  |  |  |
-| finopsbricks | auth.finopsbricks.com | rbac-design |  | L |  | NOT STARTED |  |  |
-| finopsbricks | auth.finopsbricks.com | rename-members-columns |  | S |  |  |  |  |
-| finopsbricks | auth.finopsbricks.com | return-all-validation-errors |  | S |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | 01-passthrough-modeling |  |  |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | 03-one-time-rebill |  |  |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | 04-rate-card-uniqueness |  |  |  |  |  |  |
