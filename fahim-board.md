@@ -1,6 +1,6 @@
-# Fahim Task Board -- 2026-12-05
+# Fahim Task Board -- 2026-12-11
 
-SRGA deadline: 2026-12-23 | In progress: 3 | Ready: 512 | Blocked: 2 | Done: 60 | Deleted: 19
+SRGA deadline: 2026-12-23 | In progress: 0 | Ready: 392 | Blocked: 2 | Done: 199
 
 ## How to use this board
 
@@ -18,9 +18,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 
 | Org | Repo | Task | Area | Size | SRGA | WIP Status | First step |
 |-----|------|------|------|------|------|------------|------------|
-| interalops-ai | console.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | WIP created locally | Push to repo (no write access currently) |
-| interalops-ai | timelog.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | WIP created locally | Push to repo (no write access currently) |
-| interalops-ai | tne.internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | WIP created locally | Push to repo (no write access currently) |
 
 ## Ready
 
@@ -50,10 +47,7 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | assembly-line | orchestrator.assemblyline.sh | line-visualisation |  | M | yes | NOT STARTED |  |  |
 | assembly-line | orchestrator.assemblyline.sh | recreate-an-existing-line |  | S | yes |  |  |  |
 | assembly-line | orchestrator.assemblyline.sh | worker-session-observability |  | L | yes | IN PROGRESS — Phase 1 (UI) + Phase 2 (API & CLI) shipped 202 |  |  |
-| finopsbricks | bookkeeping | docs-vs-reports-boundary |  | M | yes | COMPLETE |  |  |
 | finopsbricks | bookkeeping | migrate-fobs-to-fob-stm-cli |  | M | yes | IN PROGRESS (~90%) — source fully migrated; only deferred wo |  |  |
-| finopsbricks | bookkeeping | redefine-job-model |  | M | yes | COMPLETE — model fixed, relocated to fde-handbook, stubs cle |  |  |
-| finopsbricks | bookkeeping | working-docs-restructure |  | M | yes | COMPLETE (Phases 1–7; optional case-study generator remains) |  |  |
 | finopsbricks | factory-srga | ap-document-lines |  | L | yes | IN PROGRESS (~90%) |  |  |
 | finopsbricks | mdm.finopsbricks.com | mdm-field-type-validation |  | S | yes | IN PROGRESS (~50%): Phase 1 built without `required` (2026-1 | `setValues` checks `type` (number, date, boolean, text), `re |  |
 | finopsbricks | mdm.finopsbricks.com | mdm-lookup-pulled-time |  | S | yes | NOT STARTED |  |  |
@@ -87,16 +81,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | statements.finopsbricks.com | tab-implementation-comparison |  | L | yes | NOT STARTED | Create layout.jsx with shared header and tab navigation |  |
 | finopsbricks | statements.finopsbricks.com | transfer-pairs |  | S | yes | NOT STARTED |  |  |
 | finopsbricks | statements.finopsbricks.com | why-tests-were-committed-failing |  | L | yes | IN PROGRESS (~50%) | Fix TD parser (10 tests) |  |
-| assembly-line | assemblyline.sh | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| assembly-line | control-room | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| cashflowy | microlight.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| cashflowy | por-next | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| cashflowy | switchless | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | app-template | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | assistant.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | billing.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | chat.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | console.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | devops | cloudflare-dns-and-env-drift | 1 | S |  | NOT STARTED |  |  |
 | finopsbricks | devops | deploy-reset-instead-of-pull | 1 | S |  | NOT STARTED |  |  |
 | finopsbricks | devops | free-disk-space-prod | 1 | M |  | IN PROGRESS (~30%) |  |  |
@@ -108,23 +92,9 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | devops | track-disk-usage-weekly | 1 | S |  | IN PROGRESS (~40%) |  |  |
 | finopsbricks | devops | umami-replay-masking-hardening | 1 | S |  | NOT STARTED |  |  |
 | finopsbricks | devops | upgrade-github-actions-off-deprecated-node20 | 1 | M |  | NOT STARTED |  |  |
-| finopsbricks | documents.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | internalops.ai | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | lib-ui | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | mail.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | orchestrator.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | recordings.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | tally.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | transactions-cashflowy-io | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | transactions-cashflowy-io | icici-cc-time-confidence | 1 | S |  | NOT STARTED |  |  |
-| finopsbricks | txn.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | txn.finopsbricks.com | icici-cc-time-confidence | 1 | S |  | NOT STARTED |  |  |
-| finopsbricks | vendors.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Remove `check-types` job from ci.yml | All checked items above are applied, committed, pushed, and CI passes. |
-| finopsbricks | worker-FOB | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | finopsbricks | worker-chisel | bank-reconciliation-lines | 1 | L |  | Phase 3 started (2026-10-05): salaries, SPSG payments and th |  |  |
 | finopsbricks | worker-emiritus | emeritus-payment-reconciliation-proposal | 1 | S |  | IN PROGRESS (~70%) |  |  |
-| finopsbricks | worker-o2c | genericize-classification-and-invoices | 1 | M |  | COMPLETE |  |  |
-| finopsbricks | worker_ather | cleanup-ci-deploy-workflows | 1 | S |  | NOT STARTED | - [ ] Bump GitHub Actions to latest versions: | All checked items above are applied, committed, pushed, and CI passes. |
 | interalops-ai | console.internalops.ai | typecheck-in-ci | 1 | S |  | NOT STARTED |  |  |
 | interalops-ai | tne.internalops.ai | policies-and-rates | 1 | S |  | NOT STARTED |  |  |
 | interalops-ai | tne.internalops.ai | workflow-engine | 1 | M |  | NOT STARTED |  |  |
@@ -133,8 +103,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | app-template | sm-phone-desktop-line-rollout | 2 | M |  | NOT STARTED |  |  |
 | finopsbricks | app-template | template-refresh-middleware-and-lib-ui | 2 | M |  | PHASES 1–2 COMPLETE — release (Phase 3) open |  |  |
 | finopsbricks | assistant.finopsbricks.com | replace-amplitude-with-umami | 2 | S |  | IN PROGRESS: code committed, ship waits on the app's Umami w |  |  |
-| finopsbricks | billing.finopsbricks.com | settings-lib-ui-extraction | 2 | S |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | sortable-header-to-lib-ui | 2 | M |  | COMPLETE |  |  |
 | finopsbricks | console.finopsbricks.com | add-umami | 2 | S |  | IN PROGRESS: code committed, ship pending |  |  |
 | finopsbricks | console.finopsbricks.com | consolidate-components-to-lib-ui | 2 | S |  |  |  |  |
 | finopsbricks | lib-ui | breadcrumb-link-full-reload | 2 |  |  |  |  |  |
@@ -208,9 +176,7 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | assembly-line | control-room | fork-and-reshape |  | M |  | IN PROGRESS (~95%) | Alex in the native window: every view on this machine and al |  |
 | assembly-line | control-room | macos-signing-notarization |  | M |  | NOT STARTED — waiting on Apple Developer Program enrolment |  |  |
 | assembly-line | control-room | ssh-socket-path-too-long |  | M |  | IN PROGRESS (~70%) |  |  |
-| assembly-line | factory-actual | migrate-from-worker-actual |  | S |  | COMPLETE |  |  |
 | assembly-line | factory-actual | txn-to-actual-line |  | M |  | IN PROGRESS (~85%) |  |  |
-| assembly-line | factory-actual | txn-updates-to-actual |  | L |  | COMPLETE — 2026-09-04 |  |  |
 | assembly-line | factory-alex | bin-watch-platform-generalization |  | M |  | IN PROGRESS (~98%) — orchestrator + lib-worker shipped, all  |  |  |
 | assembly-line | factory-alex | bookkeeping-statement-rename-line |  | M |  | IN PROGRESS (~90%) — BK-SR0/BK-SR1/BK-SR2 built and verified |  |  |
 | assembly-line | factory-alex | classify-transactions-process |  | L |  |  |  |  |
@@ -232,17 +198,13 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | assembly-line | factory-alex | worker-log-cleanup-target |  | M |  |  |  |  |
 | assembly-line | factory-alex-mac | b2-archive-line |  | M |  | IN PROGRESS (~70%) |  |  |
 | assembly-line | factory-alex-mac | backlog-lines |  | M |  | IN PROGRESS (~90%): both lines pushed and run end to end loc |  |  |
-| assembly-line | factory-alex-mac | car-line-olx-adapter |  | S |  | COMPLETE |  |  |
 | assembly-line | factory-alex-mac | car-replace-sheet-with-inbox-file |  | M |  | IN PROGRESS (~92%) |  |  |
 | assembly-line | factory-alex-mac | mac-worker-file-access |  | S |  | IN PROGRESS - CAR/M/Y fixed by relocation; VM still blocked |  |  |
 | assembly-line | factory-alex-mac | migrate-from-worker-alex-mac |  | S |  | IN PROGRESS (~95%) |  |  |
-| assembly-line | factory-alex-mac | offline-youtube-line |  | M |  | COMPLETE (Phases 1-7) — 2026-06-27 |  |  |
 | assembly-line | factory-alex-mac | vm3-remux-all-audio |  | M |  | NOT STARTED |  |  |
 | assembly-line | factory-alex-mac | vm3-scratch-in-wp-doing |  | L |  | NOT STARTED |  |  |
-| assembly-line | factory-alex-mac | vm3-whisper-chunking |  | L |  | COMPLETE |  |  |
 | assembly-line | factory-alex-mac | voice-memo-line-rearchitecture |  | L |  | IMPLEMENTED — VERIFICATION DEFERRED |  |  |
 | assembly-line | factory-alex-mac | voice-memo-processing |  | L |  |  |  |  |
-| assembly-line | factory-alex-mac | voice-memo-vm0-redesign |  | M |  | COMPLETE |  |  |
 | assembly-line | factory-vrudhijain | bkdi-30-no-json |  | S |  | BLOCKED - parked 2026-10-23 so the other stations and lines  | Full raw reply captured for bkdi-30 (in `error.txt` or as a |  |
 | assembly-line | factory-vrudhijain | setup-vrudhijain-factory |  | L |  | IN PROGRESS (~85%): Phases 0–4 done 2026-10-23: BK-DI5 live; |  |  |
 | assembly-line | lib-factory | ai-sdk-adoption |  | M |  | IN PROGRESS (~25%) — Phase 1 proof-of-concept complete |  |  |
@@ -253,9 +215,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | assembly-line | lib-factory-archive | config-based-step-discovery |  | L |  | IN PROGRESS (~40%) |  |  |
 | assembly-line | lib-factory-archive | multi-step-workpiece |  | M |  | NOT STARTED |  |  |
 | finopsbricks | accounting-process-standards | fix-docs-pattern-violations |  | S |  |  |  |  |
-| finopsbricks | accounting-process-standards | lib-worker-capability-migration |  | S |  | COMPLETE |  |  |
-| finopsbricks | accounting-process-standards | step-capabilities-documentation |  | S |  | COMPLETE |  |  |
-| finopsbricks | accounting-process-standards | template-over-inline-migration |  | M |  | COMPLETE (Phases 1-6, except Phase 3 skipped) |  |  |
 | finopsbricks | assistant.finopsbricks.com | assistant-next-steps |  | S |  | NOT STARTED (roadmap / planning) | ### Phase A: Capability surface — wire REAL statements data ❌  ← recommended nex |  |
 | finopsbricks | billing.finopsbricks.com | 01-passthrough-modeling |  |  |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | 03-one-time-rebill |  |  |  |  |  |  |
@@ -264,25 +223,9 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | billing.finopsbricks.com | 06-conditional-and-formula-execution |  |  |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | 07-tiered-graduated-unit-amount |  |  |  |  |  |  |
 | finopsbricks | billing.finopsbricks.com | 08-billing-period-text-vs-date |  |  |  |  |  |  |
-| finopsbricks | billing.finopsbricks.com | README |  |  |  |  |  |  |
-| finopsbricks | billing.finopsbricks.com | api-endpoints-and-docs |  | S |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | basic-ui-scaffold |  | M |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | crud-page-naming-pattern |  | M |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | improve-app-template |  | M |  | COMPLETE |  |  |
 | finopsbricks | billing.finopsbricks.com | llm-docs-endpoints |  | S |  | IN PROGRESS (~80%) |  |  |
-| finopsbricks | billing.finopsbricks.com | metric-code-optional-flat-fee |  | S |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | rate-card-model-cleanup |  | S |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | settings-pages |  | S |  | COMPLETE |  |  |
 | finopsbricks | billing.finopsbricks.com | shared-entity-tables |  | M |  | IN PROGRESS (~85%) |  |  |
-| finopsbricks | billing.finopsbricks.com | sortable-tables |  | M |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | tiered-billable-presentation |  | L |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | url-filter-state |  | L |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | view-customer-tabs |  | S |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | view-rate-card-tabs |  | M |  | COMPLETE |  |  |
-| finopsbricks | billing.finopsbricks.com | viewmsa-tabbed-ui |  | S |  | COMPLETE |  |  |
 | finopsbricks | bookkeeping-alex | atomic-jobs-catalog |  | L |  | IN PROGRESS (~10%) — catalog drafted, no atomic job picked u |  |  |
-| finopsbricks | cli-fobs | cli-account-balance-on-date |  | M |  | COMPLETE |  |  |
-| finopsbricks | cli-fobs | transactions-edit |  | M |  | COMPLETE |  |  |
 | finopsbricks | console.finopsbricks.com | add-api-route-tests |  | S |  | NOT STARTED |  |  |
 | finopsbricks | console.finopsbricks.com | add-centralized-jsdoc-types |  | S |  | NOT STARTED |  |  |
 | finopsbricks | console.finopsbricks.com | add-hook-and-service-tests |  | M |  | NOT STARTED |  |  |
@@ -304,7 +247,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | device-setup | review-commands-consistency |  |  |  |  |  |  |
 | finopsbricks | documents.finopsbricks.com | document-types |  | M |  | IN PROGRESS (~45%) |  |  |
 | finopsbricks | documents.finopsbricks.com | object-number-dedup |  | S |  | NOT STARTED |  |  |
-| finopsbricks | fob-cli | README |  |  |  |  |  |  |
 | finopsbricks | fob-cli | cli-install-rollout |  | M |  | IN PROGRESS (~75%) — Phase 1 curl install **VALIDATED END-TO |  |  |
 | finopsbricks | fob-cli | cli-secrets-advanced-layers |  | M |  | NOT STARTED (deferred — no current pull) |  |  |
 | finopsbricks | fob-cli | cli-standards-and-wrappers |  | L |  | IN PROGRESS (~80%) — Phase 3 closed (fob-stm unification + w |  |  |
@@ -336,11 +278,8 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | fob-watch | tab-data-cache |  | M |  | IN PROGRESS (~90%) — needs a real-window check on an SSH hos |  |  |
 | finopsbricks | lib-worker | ai-sdk-adoption |  | M |  | IN PROGRESS (~25%) — Phase 1 proof-of-concept complete |  |  |
 | finopsbricks | lib-worker | config-based-step-discovery |  | L |  | IN PROGRESS (~40%) |  |  |
-| finopsbricks | lib-worker | consolidate-claude-cli |  | S |  | SUPERSEDED by [ai-sdk-adoption.md](ai-sdk-adoption.md) |  |  |
 | finopsbricks | lib-worker | intake-watch |  | M |  | IN PROGRESS (~90%) — code done and released; only the worker |  |  |
 | finopsbricks | lib-worker | multi-step-workpiece |  | M |  | NOT STARTED |  |  |
-| finopsbricks | lib-worker | openrouter-llm-client |  | M |  | SUPERSEDED by [ai-sdk-adoption.md](ai-sdk-adoption.md) |  |  |
-| finopsbricks | lib-worker | worker-auth-migration |  | M |  | COMPLETE (SUPERSEDED) |  |  |
 | finopsbricks | mail.finopsbricks.com | 03-microsoft-connections |  | S |  | NOT STARTED |  |  |
 | finopsbricks | mail.finopsbricks.com | 06-google-verification |  | S |  | IN PROGRESS (~15%) |  |  |
 | finopsbricks | mail.finopsbricks.com | 07-mailbox-reconnect |  | S |  | IN PROGRESS (~50%) — open: sidebar state, admin alert |  |  |
@@ -399,17 +338,8 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | tally-sync | write-path |  | S |  | NOT STARTED |  |  |
 | finopsbricks | tooling-handbook | partial-staging-note |  | S |  | EVALUATION |  |  |
 | finopsbricks | tooling-handbook | tool-notes-brainstorm |  | M |  | EVALUATION |  |  |
-| finopsbricks | transactions-cashflowy-io | comment-save-feedback |  | S |  | IN PROGRESS (~85%) |  |  |
-| finopsbricks | transactions-cashflowy-io | daily-digest-email |  | M |  | IN PROGRESS (~80%) — built and tested locally; not committed |  |  |
-| finopsbricks | transactions-cashflowy-io | dcb-savings-account-alerts |  | M |  | COMPLETE |  |  |
-| finopsbricks | transactions-cashflowy-io | digest-money-and-periodic |  | L |  | IN PROGRESS (~80%) — built and tested locally; not yet run a |  |  |
-| finopsbricks | transactions-cashflowy-io | idfc-first-credit-card-alerts |  | M |  | BLOCKED - awaiting the first IDFC card statement (card issue |  |  |
-| finopsbricks | transactions-cashflowy-io | mobile-friendly |  | M |  | IN PROGRESS (~95%) — Phase 5 fix-up shipped; awaiting a chec |  |  |
-| finopsbricks | transactions-cashflowy-io | transaction-comment-api |  | S |  | NOT STARTED |  |  |
-| finopsbricks | transactions-cashflowy-io | two-alerts-for-one-transaction |  | S |  | NOT STARTED |  |  |
 | finopsbricks | txn.finopsbricks.com | comment-save-feedback |  | S |  | IN PROGRESS (~85%) |  |  |
 | finopsbricks | txn.finopsbricks.com | daily-digest-email |  | M |  | IN PROGRESS (~80%) — built and tested locally; not committed |  |  |
-| finopsbricks | txn.finopsbricks.com | dcb-savings-account-alerts |  | M |  | COMPLETE |  |  |
 | finopsbricks | txn.finopsbricks.com | digest-money-and-periodic |  | L |  | IN PROGRESS (~80%) — built and tested locally; not yet run a |  |  |
 | finopsbricks | txn.finopsbricks.com | idfc-first-credit-card-alerts |  | M |  | BLOCKED - awaiting the first IDFC card statement (card issue |  |  |
 | finopsbricks | txn.finopsbricks.com | mobile-friendly |  | M |  | IN PROGRESS (~95%) — Phase 5 fix-up shipped; awaiting a chec |  |  |
@@ -420,9 +350,7 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | vscode-helper | factory-view-experiment |  | M |  | IN PROGRESS (~70%) |  |  |
 | finopsbricks | vscode-helper | finopsbricks-vscode-helper |  | M |  | IN PROGRESS (~65%) — v0.4.0 shipped: all of v0.3.0 plus a ge |  |  |
 | finopsbricks | worker-actual | txn-to-actual-line |  | M |  | IN PROGRESS (~85%) |  |  |
-| finopsbricks | worker-actual | txn-updates-to-actual |  | L |  | COMPLETE — 2026-09-04 |  |  |
 | finopsbricks | worker-agilitas | ap-line-retrofit-to-workpiece-mode |  | M |  | NOT STARTED |  |  |
-| finopsbricks | worker-agilitas2 | agilitas2-bootstrap |  | M |  | COMPLETE — scaffold committed (root-commit `1a2c34e`) |  |  |
 | finopsbricks | worker-agilitas2 | ap-line-migration |  | L |  | NOT STARTED |  |  |
 | finopsbricks | worker-agilitas2 | worker-template-update |  | M |  | IN PROGRESS (~85%) — local edits done, commit + upstream pus |  |  |
 | finopsbricks | worker-alex | bin-watch-platform-generalization |  | M |  | IN PROGRESS (~98%) — orchestrator + lib-worker shipped, all  |  |  |
@@ -436,7 +364,6 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | worker-alex | migrate-fin-ops-alex-business-logic |  | L |  |  | - [ ] Confirm process definitions exist in orchestrator (or need to be created) |  |
 | finopsbricks | worker-alex | pending-from-completed-wips |  | S |  |  |  |  |
 | finopsbricks | worker-alex | promote-send-email-to-core |  | M |  |  |  |  |
-| finopsbricks | worker-alex | shared-step-utils |  | S |  | COMPLETE |  |  |
 | finopsbricks | worker-alex | si-file-processed-email |  | M |  | IN PROGRESS (~95%) |  |  |
 | finopsbricks | worker-alex | statement-intake-line |  | M |  | IN PROGRESS (~90%) |  |  |
 | finopsbricks | worker-alex | step-folder-naming-migration |  | S |  | COMPLETE (worker-alex side) — 2026-06-01 |  |  |
@@ -445,17 +372,12 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | worker-alex | worker-log-cleanup |  | M |  | EVALUATION |  |  |
 | finopsbricks | worker-alex | worker-log-cleanup-current |  | M |  |  |  |  |
 | finopsbricks | worker-alex | worker-log-cleanup-target |  | M |  |  |  |  |
-| finopsbricks | worker-alex | workpiece-log |  | M |  | COMPLETE |  |  |
-| finopsbricks | worker-alex-mac | car-line-olx-adapter |  | S |  | COMPLETE |  |  |
 | finopsbricks | worker-alex-mac | car-replace-sheet-with-inbox-file |  | M |  | IN PROGRESS (~92%) |  |  |
 | finopsbricks | worker-alex-mac | mac-worker-file-access |  | S |  | IN PROGRESS - CAR/M/Y fixed by relocation; VM still blocked |  |  |
-| finopsbricks | worker-alex-mac | offline-youtube-line |  | M |  | COMPLETE (Phases 1-7) — 2026-06-27 |  |  |
 | finopsbricks | worker-alex-mac | vm3-remux-all-audio |  | M |  | NOT STARTED |  |  |
 | finopsbricks | worker-alex-mac | vm3-scratch-in-wp-doing |  | L |  | NOT STARTED |  |  |
-| finopsbricks | worker-alex-mac | vm3-whisper-chunking |  | L |  | COMPLETE |  |  |
 | finopsbricks | worker-alex-mac | voice-memo-line-rearchitecture |  | L |  | IMPLEMENTED — VERIFICATION DEFERRED |  |  |
 | finopsbricks | worker-alex-mac | voice-memo-processing |  | L |  |  |  |  |
-| finopsbricks | worker-alex-mac | voice-memo-vm0-redesign |  | M |  | COMPLETE |  |  |
 | finopsbricks | worker-chisel | bk-di4-line-quantities |  | L |  | BILLS DONE; RECONCILIATION PARKED (2026-10-07). The 15 bills |  |  |
 | finopsbricks | worker-chisel | document-checks-station |  | L |  | PHASE 1 DONE (2026-10-07): BK-DI3 runs report-only. Raised 2 |  |  |
 | finopsbricks | worker-chisel | operations-dashboard-line |  | L |  | LIVE (~90%): first live publish 2026-10-05 (15 widgets, 2 da |  |  |
@@ -468,17 +390,12 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | worker-nowapps | bp1-document-intake-billing-app |  |  |  |  |  |  |
 | finopsbricks | worker-nowapps | bp2-extract-msa-billing-app |  |  |  |  |  |  |
 | finopsbricks | worker-nowapps | cli-push-create-support |  |  |  |  |  |  |
-| finopsbricks | worker-nowapps | colocate-cp-report-templates |  | S |  | COMPLETE |  |  |
-| finopsbricks | worker-nowapps | cp-process-documentation |  | M |  | COMPLETE |  |  |
-| finopsbricks | worker-nowapps | cp5-billing-api-test-guide |  | L |  | COMPLETE |  |  |
 | finopsbricks | worker-nowapps | cp5-cp10-scripts-to-processes |  | M |  | IN PROGRESS (~80%) |  |  |
-| finopsbricks | worker-nowapps | cp5-simplest-customers |  | M |  | COMPLETE |  |  |
 | finopsbricks | worker-nowapps | cp6-per-customer-billing-classification |  | S |  | IN PROGRESS — Pipeline consolidated, ready for testing |  |  |
 | finopsbricks | worker-nowapps | extract-service-libs |  |  |  |  |  |  |
 | finopsbricks | worker-nowapps | filename-based-classification |  |  |  |  |  |  |
 | finopsbricks | worker-nowapps | gdrive-sync-step |  | S |  | IMPLEMENTED — needs test |  |  |
 | finopsbricks | worker-nowapps | impl-03-process-catalog |  |  |  |  |  |  |
-| finopsbricks | worker-nowapps | migrate-runclaude-to-ai-sdk |  | S |  | COMPLETE ✅ |  |  |
 | finopsbricks | worker-nowapps | rclone-hetzner-storagebox-sync |  | M |  | IN PROGRESS — Phases 1–4 done, Phase 5 (docs) done |  |  |
 | finopsbricks | worker-nowapps | revert-schedule-disabling |  | S |  |  |  |  |
 | finopsbricks | worker-nowapps | rich-msa-rate-card-extraction |  |  |  |  |  |  |
@@ -504,14 +421,12 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 | finopsbricks | worker-o2c | cleanup-old-p-series-processes |  | S |  |  | - [x] Delete `src/steps/discover_pending_msas/` (P1) |  |
 | finopsbricks | worker-o2c | cli-push-create-support |  | L |  | IN PROGRESS (~60%) — push-create tested, remaining: tags + d |  |  |
 | finopsbricks | worker-o2c | contract-to-invoice-implementation |  | L |  |  |  |  |
-| finopsbricks | worker-o2c | delete-unused-nowapps-steps |  | S |  | COMPLETE |  |  |
 | finopsbricks | worker-o2c | fix-rate-card-matching |  | S |  | NOT STARTED |  |  |
 | finopsbricks | worker-o2c | google-drive-integration |  | S |  | IN PROGRESS (~90%) |  |  |
 | finopsbricks | worker-o2c | impl-03-process-catalog |  | M |  |  |  |  |
 | finopsbricks | worker-o2c | metered-billing-data-model |  | M |  | EVALUATION | ### Phase 1: Sheet + Schema for Tiers ❌ |  |
 | finopsbricks | worker-o2c | msa-transformation-implementation |  | M |  | IN PROGRESS (~85%) |  |  |
 | finopsbricks | worker-o2c | shadow-ledger-evaluation |  | M |  | EVALUATION |  |  |
-| finopsbricks | worker-o2c | standardize-document-type-naming |  | S |  | COMPLETE |  |  |
 | finopsbricks | worker-o2c | todo-need-inputs |  | L |  |  |  |  |
 | finopsbricks | worker-sarveda | fix-supporting-docs |  | M |  |  |  |  |
 | interalops-ai | console.internalops.ai | auth-429-investigation |  | M |  | IN PROGRESS (~95%): fix live (`a8bb653`); one day of nginx l |  |  |
@@ -550,58 +465,38 @@ Area legend: 1=ci-deploy, 2=lib-ui-template, 3=tests-parsers, 4=docs-discoverabi
 
 | Org | Repo | Task | Area | SRGA | Done date |
 |-----|------|------|------|------|-----------|
+| assembly-line | assemblyline.sh | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| assembly-line | control-room | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| cashflowy | microlight.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| cashflowy | por-next | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| cashflowy | switchless | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | app-template | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | assistant.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | billing.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | chat.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | console.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | documents.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | internalops.ai | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | lib-ui | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | mail.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | orchestrator.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-11 |
+| finopsbricks | recordings.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | tally.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | txn.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | vendors.finopsbricks.com | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | worker-FOB | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| finopsbricks | worker_ather | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| interalops-ai | console.internalops.ai | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| interalops-ai | timelog.internalops.ai | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
+| interalops-ai | tne.internalops.ai | cleanup-ci-deploy-workflows | 1 |  | 2026-12-11 |
 | finopsbricks | mdm.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | finopsbricks | snapshots.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | finopsbricks | ledger.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | assembly-line | orchestrator.assemblyline.sh | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | finopsbricks | statements.finopsbricks.com | cleanup-ci-deploy-workflows | 1 | yes | 2026-12-05 |
 | finopsbricks | statements.finopsbricks.com | jpm_curr__pdf |  | yes | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | icici_cc__csv | 1 |  | 2026-12-05 |
 | finopsbricks | lib-ui | alert-status-text-contrast | 2 |  | 2026-12-05 |
 | finopsbricks | lib-ui | status-colours-raw-palette | 2 |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | parser-conflict-analysis-results | 3 |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | parser-matrix-results | 3 |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | remove-sorting-from-parsers | 3 |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | td-parser-investigation-2025-12-14 | 3 |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | account-filter-not-working |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | account-settings-tab |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | ai-accountant-implementation-plan |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | ai-chat |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | app-vs-components-separation |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | backward-compatibility-removal-plan |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | balance-vs-transfer-report-comparison |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | centralized-date-utilities |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | chart-data-fetching-patterns |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | chatbot-implementation-deviations |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | claude-code-agents-skills-commands-study |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | claude-code-discord-bridge |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | claude-code-telegram-bridge |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | claude-code-web-dashboard |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | claude-code-whatsapp-bridge |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | client-status-script-refactor |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | close-management-implementation |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | fix-invalid-regex-pattern-in-rules |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | image-based-pdf-parsing |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | issue-duplicate-validation-standards |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | overview-vs-extracted-data-tabs |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | pdf-types-flat-vs-column-based |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | period-selector-account-page |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | prevent-refetch-on-tab-change |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | raw-markdown-endpoint |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | reports-api-standardization |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | reports-rename-refactor |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | rules-dropdown-actions-fixes |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | rules-model-introspection |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | similarity-algorithms |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | statement-metadata-display |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | statement-settings-tab |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | tab-implementation-comparison |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | test_fix_priority |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | testing-strategy |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | uploads-tab-redesign |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | whatsapp-api-provider-choice |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | why-tests-were-committed-failing |  |  | 2026-12-05 |
-| finopsbricks | transactions-cashflowy-io | work-records-ui |  |  | 2026-12-05 |
 | assembly-line | factory-chisel | migrate-from-worker-chisel |  | yes | 2026-12-05 |
 | finopsbricks | ledger.finopsbricks.com | list-filters-multi-select | 7 | yes | 2026-12-05 |
 | finopsbricks | snapshots.finopsbricks.com | presentation-polish |  | yes | 2026-12-03 |
